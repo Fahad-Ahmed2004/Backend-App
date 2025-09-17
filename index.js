@@ -44,7 +44,7 @@ app.post('/api/signup', async (req, res) => {
 
         res.status(200).json({
             message: "User Created Seccessfully..",
-            saveData
+            
         });
 
     } catch (error) {
@@ -98,10 +98,9 @@ app.get('/api/login', async (req, res) => {
     } catch (error) {
 
         res.status(500).json({
-
+            
             message: "Inernal Server Error",
-            error
-
+            error      
         })
 
     }
